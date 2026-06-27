@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Geist:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #141414;
+  --color-brand-primary-container: #262626;
+  --color-brand-on-primary-container: #ffffff;
+  --color-brand-secondary: #3B82F6;
+  --color-brand-secondary-container: #e0f2fe;
+  --color-brand-on-secondary-container: #0369a1;
+  --color-brand-background: #F5F5F5;
+  --color-brand-surface: #ffffff;
+  --color-brand-on-surface: #141414;
+  --color-brand-on-surface-variant: #666666;
+  --color-brand-outline-variant: #141414;
+  --color-brand-error: #EF4444;
+  --color-brand-error-container: #FEE2E2;
+  --color-brand-on-error-container: #991B1B;
+  --color-brand-tertiary: #999999;
+  --color-brand-tertiary-container: #e5e5e5;
+  
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Force sharp geometric corners */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 4px;
+  --radius-2xl: 4px;
+  --radius-3xl: 4px;
+
+  /* Geometric offset shadows */
+  --shadow-sm: 1px 1px 0px #141414;
+  --shadow-md: 3px 3px 0px #141414;
+  --shadow-lg: 5px 5px 0px #141414;
+  --shadow-xl: 7px 7px 0px #141414;
+  --shadow-2xl: 9px 9px 0px #141414;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-background text-brand-on-surface font-sans;
+  }
+  
+  /* Set all borders to be thick and solid for geometric look */
+  .border, .border-r, .border-l, .border-t, .border-b {
+    border-color: #141414 !important;
+  }
+}
+
+/* Custom Geometric helper utility classes */
+.panel-label-geo {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #999999;
+}
+
+.panel-title-geo {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 300;
+  letter-spacing: -0.5px;
+  color: #141414;
+}
+
+.stat-large-geo {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.geo-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #141414;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F5;
+  border-left: 2px solid #141414;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #141414;
+  border: 2px solid #F5F5F5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}

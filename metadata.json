@@ -1,0 +1,6 @@
+{
+  "name": "TalentIQ Workforce Intelligence",
+  "description": "An executive employee intelligence hub and workforce planning application with predictive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
